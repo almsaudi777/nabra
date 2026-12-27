@@ -1,6 +1,6 @@
 <div dir="rtl" align="center">
 
-<img src="assets/header.png" alt="نبرة" width="620">
+<img src="header.png" alt="نبرة" width="620">
 
 ---
 
@@ -10,7 +10,7 @@
 
 **مساعد صوتي بالعربي لويندوز. تكلّم، وهي تنفّذ.**
 
-<img src="assets/demo.gif" alt="عرض توضيحي: تقول افتح المتصفح فتفتحه نبرة" width="640">
+<img src="demo.gif" alt="عرض توضيحي: تقول افتح المتصفح فتفتحه نبرة" width="640">
 
 <sub>عرض توضيحي</sub>
 
@@ -50,7 +50,7 @@
 
 المثبّت غير موقّع رقمياً، فممكن ويندوز يطلع تحذير SmartScreen. إذا حمّلته من هنا، اضغط **More info** ثم **Run anyway**.
 
-<img src="assets/how.png" alt="كيف تشتغل نبرة: صوتك ثم الفهم ثم الأمان ثم التنفيذ" width="100%">
+<img src="how.png" alt="كيف تشتغل نبرة: صوتك ثم الفهم ثم الأمان ثم التنفيذ" width="100%">
 
 ## وش يقدر يسوي
 
@@ -79,12 +79,12 @@
 
 <table>
 <tr>
-<td width="50%"><img src="assets/home.png" alt="اختيار النموذج"><p align="center">اختيار النموذج</p></td>
-<td width="50%"><img src="assets/voice.png" alt="بصمة الصوت"><p align="center">بصمة الصوت</p></td>
+<td width="50%"><img src="home.png" alt="اختيار النموذج"><p align="center">اختيار النموذج</p></td>
+<td width="50%"><img src="voice.png" alt="بصمة الصوت"><p align="center">بصمة الصوت</p></td>
 </tr>
 <tr>
-<td><img src="assets/usage.png" alt="استهلاك المفتاح"><p align="center">متابعة استهلاك المفتاح</p></td>
-<td><img src="assets/account.png" alt="الإعدادات"><p align="center">الإعدادات وألوان الواجهة</p></td>
+<td><img src="usage.png" alt="استهلاك المفتاح"><p align="center">متابعة استهلاك المفتاح</p></td>
+<td><img src="account.png" alt="الإعدادات"><p align="center">الإعدادات وألوان الواجهة</p></td>
 </tr>
 </table>
 
